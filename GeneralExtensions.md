@@ -1,4 +1,4 @@
-[Back to Home](https://bitbucket.org/ademcatamak/alternatives/wiki/Home)
+[Back to Home](https://github.com/AdemCatamak/Alternatives/wiki)
 
 # GeneralExtensions #
 
@@ -114,4 +114,4 @@ string FirstLetterToUpperAll(this string text, , params char[] markers)
 FirstLetterToUpperAll extensions search first letter and all first letter shown given marker characters. When letters are found, replace it upper version and return new string.
 
 
-[Back to Home](https://bitbucket.org/ademcatamak/alternatives/wiki/Home)
+[Back to Home](https://github.com/AdemCatamak/Alternatives/wiki)

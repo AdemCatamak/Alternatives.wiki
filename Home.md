@@ -6,7 +6,7 @@ Also you can use this solution via NuGet (PM > Install-Package Alternatives) (ht
 
 ## Usage ##
 
-1. [CryptographyEngine](https://bitbucket.org/ademcatamak/alternatives/wiki/1%20-%20CryptographyEngine)
-2. [ConverterExtensions](https://bitbucket.org/ademcatamak/alternatives/wiki/2%20-%20ConverterExtensions)
-3. [GeneralExtensions](https://bitbucket.org/ademcatamak/alternatives/wiki/3%20-%20GeneralExtensions)
-4. [ReflectionExtensions](https://bitbucket.org/ademcatamak/alternatives/wiki/4%20-%20ReflectionExtensions)
+1. [CryptographyEngine](https://github.com/AdemCatamak/Alternatives/wiki/CryptographyEngine)
+2. [ConverterExtensions](https://github.com/AdemCatamak/Alternatives/wiki/ConverterExtensions)
+3. [GeneralExtensions](https://github.com/AdemCatamak/Alternatives/wiki/GeneralExtensions)
+4. [ReflectionExtensions](https://github.com/AdemCatamak/Alternatives/wiki/ReflectionExtensions)
